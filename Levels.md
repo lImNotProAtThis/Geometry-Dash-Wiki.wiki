@@ -1,0 +1,1 @@
+There are currently 21 levels in the game. Each with it's own difficulty. [This page is not completed.]
