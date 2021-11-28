@@ -1,1 +1,1 @@
-Welcome to the Geometry-Dash-Wiki wiki!
+Welcome to the Geometry-Dash-Wiki
