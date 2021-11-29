@@ -1,1 +1,1 @@
-In the Icon Kit, you can change your icon, ship, ufo and more. There are lot of things to choose and to buy. [NOTE: This page is incomplete!!!]
+In the Icon Kit, you can change your icon, ship, ball and more. There are lot of things to choose and to buy. You can get icons by buying them in the Shop, collecting coins, stars etc. [NOTE: This page is incomplete!!!]
