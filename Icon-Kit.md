@@ -1,0 +1,1 @@
+In the Icon Kit, you can change your icon, ship, ufo and more. There are lot of things to choose and to buy. [NOTE: This page is incomplete!!!]
