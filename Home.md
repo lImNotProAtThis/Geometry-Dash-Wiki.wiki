@@ -1,1 +1,1 @@
-Welcome to the Geometry-Dash-Wiki
+Welcome to the Geometry Dash Wiki. Here you can find information about GD!
